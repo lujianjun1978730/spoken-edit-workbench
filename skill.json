@@ -1,0 +1,19 @@
+{
+  "name": "spoken-edit-workbench",
+  "display_name": "中文口播剪辑工作台",
+  "type": "muse-skill",
+  "version": "1.0.0",
+  "repository": "https://github.com/lujianjun1978730/spoken-edit-workbench",
+  "install": {
+    "target_dir": "~/workspace/custom-skills/spoken-edit-workbench",
+    "entry": "SKILL.md",
+    "steps": [
+      "git clone https://github.com/lujianjun1978730/spoken-edit-workbench.git ~/workspace/custom-skills/spoken-edit-workbench",
+      "确认 SKILL.md 存在于目标目录",
+      "确认系统已安装 ffmpeg（ffmpeg -version 可运行）；脚本仅用 Python 标准库，无需安装第三方包",
+      "运行自测确认环境可用：python3 ~/workspace/custom-skills/spoken-edit-workbench/scripts/test_spoken_edit.py（21 项全部通过即正常）",
+      "安装完成，技能可被自动发现并触发"
+    ]
+  },
+  "agent_instruction": "用户把本仓库地址发给你时，按 install.steps 完成安装：克隆仓库到 target_dir，确认 entry 文件存在，确认 ffmpeg 可用，运行自测，然后告诉用户安装完成及触发方式（见 SKILL.md 与使用说明.txt）。"
+}
